@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+.app{
+    width:90%;
+    max-width:700px;
+    margin:50px auto;
+    background:rgba(30,30,30,0.8);
+    backdrop-filter:blur(12px);
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+}
+
+.todo-form{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.todo-form input{
+    flex:1;
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.todo-form button{
+    padding:14px 25px;
+    border:none;
+    border-radius:10px;
+    background:#2196f3;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.todo-form button:hover{
+    background:#1976d2;
+}
+
+.filter{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filter button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#444;
+    color:white;
+}
+
+.filter button:hover{
+    background:#000;
+}
+
+.todo-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:#f5f5f5;
+    margin-bottom:12px;
+    padding:15px;
+    border-radius:10px;
+}
+
+.todo-item span{
+    flex:1;
+    font-size:17px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.todo-item input[type="text"]{
+    flex:1;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.todo-item button{
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+}
+
+.todo-item button:nth-child(3){
+    background:#ff9800;
+}
+
+.todo-item button:nth-child(4){
+    background:#f44336;
+}
+
+.todo-item button:hover{
+    opacity:.8;
+}
+
+h2{
+    text-align:center;
+    color:#777;
+    margin-top:30px;
+}
+
+@media(max-width:600px){
+
+.todo-form{
+    flex-direction:column;
+}
+
+.todo-item{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.todo-item button{
+    width:100%;
+}
+
+.filter{
+    flex-wrap:wrap;
+}
+
+}
